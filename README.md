@@ -32,6 +32,7 @@
 - [Terminal Identity](https://github.com/doyoon530/terminal-identity#readme) - 🖥️ Generate terminal-style SVG identity cards for your github profile readme with live stats, 4 provider shells, 8 themes, and zero config.
 - [Waka Readme](https://github.com/athul/waka-readme#readme) - Wakatime weekly metrics on your profile readme.
 - [YouTube Stats Card](https://github.com/Dhyeythumar/youtube-stats-card#readme) - 🚀 Dynamic YouTube stats card for your github readmes.
+- [Traffic Dashboard](https://github.com/uniqueopensource/traffic-dashboard) - Archive repository traffic and show views, visitors, and full clones as a README-ready SVG.
 
 ## Readme Generator
 
