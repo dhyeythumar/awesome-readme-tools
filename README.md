@@ -64,6 +64,7 @@
 - [Hits](https://github.com/dwyl/hits) - 📈 General purpose hits (page views) counter.
 - [Markdown Badges](https://github.com/Ileriayo/markdown-badges#readme) - Badges for your profile and projects.
 - [My Badges](https://github.com/my-badges/my-badges) - 💎 Funny badges. Similar to GitHub Achievements, but users can define own badges.
+- [README Pixel Pet](https://github.com/41angelscld/readme-pixel-pet#readme) - Generate a pixel pet as an offline SVG or a profile card with a daily status.
 - [Shields](https://github.com/badges/shields#readme) - Concise, consistent, and legible badges in SVG and raster format.
 - [StackOverflow Badge](https://github.com/claytonjhamilton/stackoverflow-badge#readme) - Display your stats with this unique StackOverflow badge.
 - [Visitor Badge](https://github.com/jwenjian/visitor-badge#readme) - A badge generator service to count visitors of your markdown file.
