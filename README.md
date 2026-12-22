@@ -54,6 +54,7 @@
 - [Ghstats](https://github.com/tiennm99/ghstats#readme) - Go CLI + GitHub Action that generates 9 themed SVG profile cards with 61+ themes and byte-weighted commit-to-language attribution.
 - [Github Activity Readme](https://github.com/jamesgeorge007/github-activity-readme#readme) - Updates readme with the recent github activity of a user.
 - [My Most Famous Followers](https://github.com/Joe-Huber/my-most-followed-followers) - Automatically creates a table in your read me with your most followed followers.
+- [Print My Year](https://github.com/StayPirate/print-my-year#readme) - Turns your contribution graph into an animated SVG of a 3D printer that prints your year, layer by layer.
 - [Profile Readme](https://github.com/actions-js/profile-readme#readme) - Display profile activity and other cool widgets in your profile readme.
 - [Profile Readme Stats](https://github.com/teoxoy/profile-readme-stats#readme) - Showcase your github stats on your profile readme.
 - [Waka Readme Stats](https://github.com/anmol098/waka-readme-stats#readme) - GitHub action helps to add cool dev metrics to your github profile readme.
