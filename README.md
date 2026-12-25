@@ -60,6 +60,7 @@
 
 ## Badges
 
+- [buymeatokens](https://github.com/Renanuya/buymeatokens-oss#readme) - Live badge that shows how much support a project has received for its AI tool costs.
 - [Git Badges](https://github.com/puf17640/git-badges#readme) - An API serving useful badges for your github profile readme 🚀.
 - [Hits](https://github.com/dwyl/hits) - 📈 General purpose hits (page views) counter.
 - [Markdown Badges](https://github.com/Ileriayo/markdown-badges#readme) - Badges for your profile and projects.
