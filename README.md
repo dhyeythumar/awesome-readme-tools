@@ -74,6 +74,7 @@
 - [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy#readme) - 🏆 Add dynamically generated github trophy on your readme.
 - [GitHub Readme Quotes](https://github.com/PiyushSuthar/github-readme-quotes#readme) - 🔥 Add programming quotes to your github readme.
 - [GitHub Stats Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style#readme) - Generate :octocat: Stats as like Terminal Interface with typing effects dynamically for your profile Readme
+- [README GEO Editor](https://github.com/yuzhang-zhong/README-GEO-editor#readme) - Compare a rewritten README with the original as GitHub renders it, fix single sentences, and commit only the changes you accept.
 - [Readme Jokes](https://github.com/ABSphreak/readme-jokes#readme) - 😄 Jokes for your github readmes.
 - [Random Memer](https://github.com/techytushar/random-memer#readme) - Returns random meme images scraped from Memedroid.
 - [Spotify GitHub Profile](https://github.com/kittinan/spotify-github-profile#readme) - Show your Spotify playing on your github profile.
